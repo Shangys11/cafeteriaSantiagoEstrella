@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafetería Dulce Aroma</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Cafetería Dulce Aroma – Santiago Estrella</h1>
+
+        <nav>
+            <ul class="menu">
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#horario">Horario</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#catalogo">Ver catálogo</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio">
+            <h2>Bienvenidos</h2>
+            <p>Disfruta del mejor café artesanal de la ciudad preparado con granos 100% orgánicos.</p>
+
+            <img src="https://th.bing.com/th/id/OIP.JmFC6sYb9rIkBXd4k3mOqQHaE6?w=297&h=197&c=7&r=0&o=7&pid=1.7&rm=3" alt="Cafetería">
+        </section>
+
+        <section id="menu">
+            <h2>Menú principal</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Bebida</th>
+                        <th>Precio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Café Americano</td><td>$35</td></tr>
+                    <tr><td>Capuchino</td><td>$45</td></tr>
+                    <tr><td>Latte Vainilla</td><td>$50</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="catalogo">
+            <h2>Catálogo</h2>
+            <p>Puedes consultar nuestro catalogo aqui:</p>
+            <a href="datos.xml" target="_blank">Ver servicios en XML</a>
+        </section>
+
+        <section id="video">
+            <h2>Nuestra historia</h2>
+            <p>Conoce un poco más de nuestra cafetería:</p>
+            <iframe width="350" height="200" src="https://www.youtube.com/embed/2Gg6Seob5Mg" frameborder="0" allowfullscreen></iframe>
+        </section>
+
+        <section id="contacto">
+            <h2>Formulario de contacto</h2>
+
+            <form>
+                <label>Nombre:</label>
+                <input type="text" required>
+
+                <label>Correo electrónico:</label>
+                <input type="email" required>
+
+                <label>Asunto:</label>
+                <input type="text" required pattern="[A-Za-z0-9\s]{3,40}">
+
+                <label>Mensaje:</label>
+                <textarea required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        © 2025 Cafetería Dulce Aroma. Proyecto estudiantil.
+    </footer>
+
+</body>
+</html>

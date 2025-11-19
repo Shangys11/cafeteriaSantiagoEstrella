@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogo>
+    <servicio>
+        <nombre>Café Americano</nombre>
+        <precio>35</precio>
+    </servicio>
+
+    <servicio>
+        <nombre>Capuchino</nombre>
+        <precio>45</precio>
+    </servicio>
+
+    <servicio>
+        <nombre>Latte Vainilla</nombre>
+        <precio>50</precio>
+    </servicio>
+</catalogo>
